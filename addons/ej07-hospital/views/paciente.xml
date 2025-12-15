@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="hospital_paciente_action" model="ir.actions.act_window">
+        <field name="name">Pacientes</field>
+        <field name="res_model">hospital.paciente</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="hospital_menu" name="Hospital"/>
+    <menuitem id="hospital_paciente_menu" name="Pacientes"
+              parent="hospital_menu" action="hospital_paciente_action"/>
+
+    <record id="hospital_paciente_view_form" model="ir.ui.view">
+        <field name="name">hospital.paciente.form</field>
+        <field name="model">hospital.paciente</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="nombre"/>
+                        <field name="apellidos"/>
+                        <field name="sintomas"/>
+                    </group>
+
+                    <group string="Consultas del paciente">
+                        <field name="consulta_ids">
+                            <list>
+                                <field name="medico_id"/>
+                                <field name="diagnostico"/>
+                            </list>
+                        </field>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="hospital_paciente_view_tree" model="ir.ui.view">
+        <field name="name">hospital.paciente.tree</field>
+        <field name="model">hospital.paciente</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="nombre"/>
+                <field name="apellidos"/>
+                <field name="sintomas"/>
+            </list>
+        </field>
+    </record>
+</odoo>

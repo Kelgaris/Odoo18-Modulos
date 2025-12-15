@@ -1,0 +1,1 @@
+{"context": {"lang": "es_ES", "tz": "Europe/Madrid", "uid": 2}, "db": "odoo-db", "debug": "1", "login": "admin@example.com", "uid": 2, "session_token": "f37026d3d6b76e01547513c0bc7cf752abca5b0fc648ed11c84ce2e7d39b18a5", "_trace": [{"platform": "windows", "browser": "chrome", "ip_address": "172.19.0.1", "first_activity": 1765398823, "last_activity": 1765645420}]}
